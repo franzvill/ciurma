@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ciurma-hub"
+version = "0.1.0"
+description = "Ciurma — MCP coordination hub for Claude Code sessions"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp==3.4.2",
+]
+
+[project.scripts]
+ciurma-hub = "hub.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hub"]

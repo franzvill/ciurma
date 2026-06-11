@@ -1,0 +1,3 @@
+# Ciurma opt-in marker. The ciurma plugin's hooks only act in repos whose root
+# contains this file — check it in. Without it the user-level plugin stays
+# inert (no board brief, no lock enforcement, no autonomous Stop hook).

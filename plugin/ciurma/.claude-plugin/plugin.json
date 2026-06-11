@@ -1,0 +1,8 @@
+{
+  "name": "ciurma",
+  "description": "Ciurma coordination hub client: MCP server connection, lock-enforcement and board-brief hooks, autonomous-mode Stop hook, and /ciurma:* commands for multi-session Claude Code coordination.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Francesco Villano"
+  }
+}

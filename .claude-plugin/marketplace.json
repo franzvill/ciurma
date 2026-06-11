@@ -1,0 +1,14 @@
+{
+  "name": "ciurma",
+  "owner": {
+    "name": "Francesco Villano"
+  },
+  "description": "Local marketplace for the Ciurma coordination hub plugin.",
+  "plugins": [
+    {
+      "name": "ciurma",
+      "source": "./plugin/ciurma",
+      "description": "Ciurma coordination hub client: MCP server connection, lock-enforcement and board-brief hooks, autonomous-mode Stop hook, and /ciurma:* commands."
+    }
+  ]
+}

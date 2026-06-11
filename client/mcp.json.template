@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ciurma": {
+      "type": "http",
+      "url": "http://ciurma.tailnet.local:8787/mcp",
+      "headers": { "Authorization": "Bearer ${CIURMA_TOKEN}" }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Secrets — the hub's shared bearer token must never be committed.
+# (If this repo was ever pushed with the token present, rotate it.)
+.ciurma-token
+
+# Hub state (SQLite + WAL sidecars)
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+
+# OS
+.DS_Store
